@@ -1,0 +1,45 @@
+# Catatan Perubahan VicPilem
+
+## 1.4.5 — Pembaruan online Android dan Windows
+
+**Status: sedang disiapkan; verifikasi akhir dan publikasi belum selesai.**
+
+### Ditambahkan
+
+- Tombol **Cek versi & pembaruan** pada Setelan Android, Android TV, dan Windows.
+- Pemeriksaan versi saat aplikasi dibuka, dengan jalur manual untuk memeriksa kembali.
+- Dialog pembaruan berisi versi terpasang, versi baru, dan catatan perubahan.
+- Pengunduhan paket resmi GitHub Releases dengan pemeriksaan ukuran serta SHA-256.
+- Alur pemasangan dengan persetujuan pengguna, bukan instalasi diam-diam.
+- Manifest pembaruan terpisah untuk Android dan Windows dalam satu repositori.
+- Dokumentasi rilis serta checksum paket yang dapat diperiksa pengguna.
+
+### Dipertahankan
+
+- Nomor versi Android dan Windows seragam; Android memakai kode versi yang meningkat.
+- Identitas paket dan kunci tanda tangan Android dipertahankan untuk pemasangan di atas versi lama.
+- Data Pustaka, Riwayat, Setelan, dan PIN tidak dimasukkan ke paket rilis.
+- Fitur PIN opsional, filter Beranda, pilihan tema, serta kontrol pemutar tetap tersedia.
+
+Lihat [catatan rilis lengkap](RELEASE-NOTES-1.4.5.md) untuk alur pemasangan, keamanan, dan batasan.
+
+## 1.4.4 — PIN opsional dan perbaikan tampilan
+
+Versi ini telah disiapkan sebelum publikasi repositori GitHub; belum memiliki updater online.
+
+### Android / Android TV
+
+- PIN Mode Dewasa 4–6 digit bersifat opsional dan nonaktif secara bawaan.
+- Mengaktifkan Konten 18+ tidak memaksa pengguna membuat PIN.
+- Saat PIN aktif, area serta pemutaran dewasa dikunci kembali setelah aplikasi ditinggalkan.
+- Banner Beranda diperbaiki agar gambar kanan dan gradasi tidak meninggalkan strip kosong.
+- Beranda tetap menyaring judul dewasa.
+
+### Windows
+
+- Versi diselaraskan menjadi 1.4.4.
+- PIN opsional serta penguncian area dewasa diterapkan pada edisi PC.
+- Filter Beranda diperluas; keterbacaan tombol **Lihat semua** diperbaiki.
+- Pilihan DNS ditambahkan, dengan label sistem operasi **Sistem**, bukan **Sistem Android**.
+
+**Catatan DNS Windows:** menyimpan pilihan/probe DNS tidak sama dengan menerapkan resolver tersebut ke seluruh koneksi aplikasi. Tidak ada klaim bahwa DNS Windows berubah pada tingkat sistem.
