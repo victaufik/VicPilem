@@ -1,1 +1,12 @@
-{"schemaVersion":1,"version":"1.4.5","versionCode":39,"url":"https://github.com/victaufik/VicPilem/releases/download/v1.4.5/VicPilem-1.4.5-portable.zip","sha256":"9a93830106a700f0f30df210911f26ee28a937837737732ad402fd858f3e153a","size":94781638,"notes":"VicPilem 1.4.5 — Pembaruan Windows. Rilis resmi: https://github.com/victaufik/VicPilem/releases/tag/v1.4.5","releaseUrl":"https://github.com/victaufik/VicPilem/releases/tag/v1.4.5","publishedAt":"2026-12-27T02:45:19Z"}
+{
+    "schemaVersion":  1,
+    "version":  "1.4.7",
+    "url":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.7/VicPilem-Setup-1.4.7.exe",
+    "sha256":  "9596947c87be20cee872b372d194548e5cf6f469a8c57493be046dfcafa07387",
+    "size":  94964779,
+    "portableUrl":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.7/VicPilem-1.4.7-portable.zip",
+    "portableSha256":  "887f3562bbedaacd74b1199b10e1032862916ce12903eb78c168a61b10848f5c",
+    "portableSize":  94789143,
+    "releaseUrl":  "https://github.com/victaufik/VicPilem/releases/tag/v1.4.7",
+    "notes":  "Windows 1.4.7: DNS internal aplikasi (Google/Cloudflare/Quad9 lewat DNS-over-HTTPS) tanpa mengubah DNS Windows atau mengikuti DNS ISP. Pemutar, katalog, subtitle, unduhan, dan pembaruan memakai DNS pilihan aplikasi. Pesan gagal putar lebih jelas. Data pengguna tetap tersimpan."
+}
