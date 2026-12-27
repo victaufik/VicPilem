@@ -1,12 +1,12 @@
 {
     "schemaVersion":  1,
-    "version":  "1.4.7",
-    "url":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.7/VicPilem-Setup-1.4.7.exe",
-    "sha256":  "9596947c87be20cee872b372d194548e5cf6f469a8c57493be046dfcafa07387",
-    "size":  94964779,
-    "portableUrl":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.7/VicPilem-1.4.7-portable.zip",
-    "portableSha256":  "887f3562bbedaacd74b1199b10e1032862916ce12903eb78c168a61b10848f5c",
-    "portableSize":  94789143,
-    "releaseUrl":  "https://github.com/victaufik/VicPilem/releases/tag/v1.4.7",
-    "notes":  "Windows 1.4.7: DNS internal aplikasi (Google/Cloudflare/Quad9 lewat DNS-over-HTTPS) tanpa mengubah DNS Windows atau mengikuti DNS ISP. Pemutar, katalog, subtitle, unduhan, dan pembaruan memakai DNS pilihan aplikasi. Pesan gagal putar lebih jelas. Data pengguna tetap tersimpan."
+    "version":  "1.4.9",
+    "url":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.9/VicPilem-Setup-1.4.9.exe",
+    "sha256":  "c4185e2f6c76dfc60d55500a2cd3a73b232694064393ccf1311ea06bcb673c19",
+    "size":  94967619,
+    "portableUrl":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.9/VicPilem-1.4.9-portable.zip",
+    "portableSha256":  "293317e4b84e0c11804e008be822b5eb92aab5d51119339c3a158e6b13d81900",
+    "portableSize":  94792060,
+    "releaseUrl":  "https://github.com/victaufik/VicPilem/releases/tag/v1.4.9",
+    "notes":  "Windows 1.4.9: pilih tampilan Terang, Gelap, AMOLED, dan Ikuti sistem di Setelan. Profil baru memakai DNS Google di dalam aplikasi; DNS Windows tidak diubah. Data pengguna tetap dipertahankan saat memperbarui."
 }
