@@ -1,11 +1,10 @@
 {
     "schemaVersion":  1,
-    "version":  "1.4.7",
-    "versionCode":  41,
-    "url":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.7/VicPilem-v1.4.7.apk",
-    "sha256":  "42d5a0fe0e3e1369326bd5556409d6bf487efa790eae8abe045f15fed03b6d48",
-    "size":  15848087,
-    "notes":  "# VicPilem 1.4.7 — Pembaruan Android\n\nAndroid 1.4.7 (versionCode 41) dari 1.4.6. Pasang di atas versi lama; data Riwayat, Pustaka, dan Setelan tetap tersimpan. \n\n## Lebih cepat\n\n- Aplikasi terbuka jauh lebih cepat: di STB uji, Beranda siap dalam sekitar 3 detik (sebelumnya sekitar 13 detik).\n- Katalog, detail film, dan poster dimuat lebih cepat dan lebih hemat memori.\n- Koneksi katalog lebih stabil pada jaringan yang IPv6-nya bermasalah.\n\n## Unduhan\n\n- **Unduhan** kini menjadi menu utama di bawah Pustaka.\n- Video yang selesai diunduh langsung diputar dari file lokal: Unduhan → pilih video → OK.\n- Persentase unduhan yang sedang berjalan ditampilkan.\n- Pilihan resolusi unduhan dapat dipilih dengan D-pad dan OK pada remote STB.\n\n## Tampilan\n\n- Tekan lama kartu Riwayat untuk membuka **Detail film** (dengan deskripsi), **Hapus dari Riwayat**, atau **Batal**.\n- Label genre di Beranda tidak lagi menempel (misalnya `Anime, Aksi, Petualangan`).\n- Ikon aplikasi di ponsel mengikuti ikon Windows; ikon dan banner Android TV tetap utuh.\n\n## Pemasangan\n\nAplikasi 1.4.5 atau 1.4.6 dapat memperbarui lewat **Setelan → Cek versi \u0026 pembaruan**. Aplikasi memeriksa ukuran dan SHA-256 paket, lalu meminta konfirmasi pemasangan — tidak ada instalasi diam-diam.\n\nSHA-256 `VicPilem-v1.4.7.apk`: `42d5a0fe0e3e1369326bd5556409d6bf487efa790eae8abe045f15fed03b6d48`",
-    "releaseUrl":  "https://github.com/victaufik/VicPilem/releases/tag/v1.4.7",
-    "publishedAt":  "2026-12-27T07.47.27Z"
+    "version":  "1.4.9",
+    "versionCode":  43,
+    "url":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.9/VicPilem-v1.4.9.apk",
+    "sha256":  "557d465fca621b21ec841ceb22988eb8f86a4ce6d7318e9af8d170500b8585d8",
+    "size":  15852182,
+    "notes":  "VicPilem Android 1.4.9\n\n- Ikon VicPilem baru digunakan di dalam aplikasi.\n- Judul VicPilem ganda di bagian atas beranda TV dihapus.\n- Tombol Unduh untuk serial memakai episode yang dipilih dan langsung menuju pilihan kualitas jika tersedia.\n- Kredit diperbaiki menjadi VicPilem : by Victaufik Studio.\n- Pilihan tampilan terang, gelap, AMOLED, dan mengikuti sistem.\n- Di pemutar TV, tombol Kembali menyembunyikan kontrol terlebih dahulu sebelum keluar.\n- Pemeriksaan sertifikat pembaruan diperbaiki untuk Android 9.\n\nPada sebagian STB Android 9 yang masih memakai 1.4.5 atau 1.4.7, updater lama dapat gagal memverifikasi APK. Pasang APK resmi ini sekali di atas aplikasi lama tanpa mencopotnya; data tetap dipertahankan. Izinkan pemasangan dari sumber yang dipilih jika Android meminta. Pembaruan berikutnya memakai updater yang sudah diperbaiki.\n\nWindows tetap tersedia pada rilis v1.4.7.\n\nSHA-256 VicPilem-v1.4.9.apk: 557d465fca621b21ec841ceb22988eb8f86a4ce6d7318e9af8d170500b8585d8",
+    "releaseUrl":  "https://github.com/victaufik/VicPilem/releases/tag/v1.4.9"
 }
