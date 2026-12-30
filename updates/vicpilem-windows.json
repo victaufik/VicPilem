@@ -1,12 +1,13 @@
 {
-  "schemaVersion": 1,
-  "version": "1.4.9",
-  "url": "https://github.com/victaufik/VicPilem/releases/download/v1.4.9/VicPilem-Setup-1.4.9.exe",
-  "sha256": "53d6a54c513051dc4dd2b58d45f5871574954e142889c1f8942f3107878868d9",
-  "size": 94968400,
-  "portableUrl": "https://github.com/victaufik/VicPilem/releases/download/v1.4.9/VicPilem-1.4.9-portable.zip",
-  "portableSha256": "7028952809057a8175216f2d3eafe5da2af2a20e1013beb5823063447954245e",
-  "portableSize": 94792874,
-  "releaseUrl": "https://github.com/victaufik/VicPilem/releases/tag/v1.4.9",
-  "notes": "Windows 1.4.9: tema terang, gelap, AMOLED, dan mengikuti sistem; DNS Google bawaan; kredit VicPilem : by Victaufik Studio; versi 1.4.9."
+    "schemaVersion":  1,
+    "version":  "1.4.10",
+    "url":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.10/VicPilem-Setup-1.4.10.exe",
+    "sha256":  "8b5a065b9d857addd3d948a096fb4265b99e98561b1520b4419b2a1cd17b8ece",
+    "size":  194340082,
+    "portableUrl":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.10/VicPilem-1.4.10-portable.zip",
+    "portableSha256":  "4be40f0713bfe08b2b8c9c22f360b41e5bb04a4a39a2ce6a8d00145f5a7d7662",
+    "portableSize":  194801961,
+    "notes":  "# VicPilem 1.4.10\n\n- **Android, Android TV, dan Windows:** menu **Kualitas \u0026 audio** menampilkan edisi audio yang ditemukan, termasuk suara asli, Indonesia, dan bahasa lain, tepat di bawah pilihan resolusi. Pilihan tambahan dapat muncul bertahap, tanpa mengganti audio yang sedang diputar.\n- **Android dan Android TV:** hasil pemilihan pemeran tampil sebagai kisi poster. Baris tombol di halaman detail dapat digulir dengan D-pad hingga tombol Trailer.\n- **Windows:** sinkronisasi subtitle mendukung langkah 0,1; 0,5; 1; dan 5 detik, masukan khusus, serta reset. Subtitle yang dikelola aplikasi tidak lagi bertumpuk dengan trek subtitle bawaan VLC.\n- **Android dan Windows:** SubDL menambah opsi pencarian subtitle. Subtitle bawaan sumber video tetap diutamakan.\n\nPasang Android di atas versi sebelumnya, tanpa mencopot aplikasi, untuk mempertahankan data. Untuk Windows portabel, pertahankan folder `Data` saat mengganti berkas aplikasi.\n",
+    "releaseUrl":  "https://github.com/victaufik/VicPilem/releases/tag/v1.4.10",
+    "publishedAt":  "2026-12-29T23:49:21Z"
 }

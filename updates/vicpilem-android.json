@@ -1,10 +1,11 @@
 {
     "schemaVersion":  1,
-    "version":  "1.4.9",
-    "versionCode":  43,
-    "url":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.9/VicPilem-v1.4.9.apk",
-    "sha256":  "557d465fca621b21ec841ceb22988eb8f86a4ce6d7318e9af8d170500b8585d8",
-    "size":  15852182,
-    "notes":  "VicPilem Android 1.4.9\n\n- Ikon VicPilem baru digunakan di dalam aplikasi.\n- Judul VicPilem ganda di bagian atas beranda TV dihapus.\n- Tombol Unduh untuk serial memakai episode yang dipilih dan langsung menuju pilihan kualitas jika tersedia.\n- Kredit diperbaiki menjadi VicPilem : by Victaufik Studio.\n- Pilihan tampilan terang, gelap, AMOLED, dan mengikuti sistem.\n- Di pemutar TV, tombol Kembali menyembunyikan kontrol terlebih dahulu sebelum keluar.\n- Pemeriksaan sertifikat pembaruan diperbaiki untuk Android 9.\n\nPada sebagian STB Android 9 yang masih memakai 1.4.5 atau 1.4.7, updater lama dapat gagal memverifikasi APK. Pasang APK resmi ini sekali di atas aplikasi lama tanpa mencopotnya; data tetap dipertahankan. Izinkan pemasangan dari sumber yang dipilih jika Android meminta. Pembaruan berikutnya memakai updater yang sudah diperbaiki.\n\nWindows tetap tersedia pada rilis v1.4.7.\n\nSHA-256 VicPilem-v1.4.9.apk: 557d465fca621b21ec841ceb22988eb8f86a4ce6d7318e9af8d170500b8585d8",
-    "releaseUrl":  "https://github.com/victaufik/VicPilem/releases/tag/v1.4.9"
+    "version":  "1.4.10",
+    "versionCode":  44,
+    "url":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.10/VicPilem-v1.4.10.apk",
+    "sha256":  "6f50af19e0d0f356e9c14e67ee28ca20b599dbf36efbda073f6181790b4dadd4",
+    "size":  15860369,
+    "notes":  "# VicPilem 1.4.10\n\n- **Android, Android TV, dan Windows:** menu **Kualitas \u0026 audio** menampilkan edisi audio yang ditemukan, termasuk suara asli, Indonesia, dan bahasa lain, tepat di bawah pilihan resolusi. Pilihan tambahan dapat muncul bertahap, tanpa mengganti audio yang sedang diputar.\n- **Android dan Android TV:** hasil pemilihan pemeran tampil sebagai kisi poster. Baris tombol di halaman detail dapat digulir dengan D-pad hingga tombol Trailer.\n- **Windows:** sinkronisasi subtitle mendukung langkah 0,1; 0,5; 1; dan 5 detik, masukan khusus, serta reset. Subtitle yang dikelola aplikasi tidak lagi bertumpuk dengan trek subtitle bawaan VLC.\n- **Android dan Windows:** SubDL menambah opsi pencarian subtitle. Subtitle bawaan sumber video tetap diutamakan.\n\nPasang Android di atas versi sebelumnya, tanpa mencopot aplikasi, untuk mempertahankan data. Untuk Windows portabel, pertahankan folder `Data` saat mengganti berkas aplikasi.\n",
+    "releaseUrl":  "https://github.com/victaufik/VicPilem/releases/tag/v1.4.10",
+    "publishedAt":  "2026-12-29T23:49:21Z"
 }
