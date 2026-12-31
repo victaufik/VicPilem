@@ -1,13 +1,13 @@
 {
     "schemaVersion": 1,
-    "version": "1.4.11",
-    "url": "https://github.com/victaufik/VicPilem/releases/download/v1.4.11/VicPilem-Setup-1.4.11.exe",
-    "sha256": "67232b1128fafaa941e26dbd1bce82d7d6d22117e0229cf491e0f516d59f15dd",
-    "size": 194349316,
-    "portableUrl": "https://github.com/victaufik/VicPilem/releases/download/v1.4.11/VicPilem-1.4.11-portable.zip",
-    "portableSha256": "fdb6f31b9d376fa0815c413822672de2de0056aecca7cbfdf28372c7c7671865",
-    "portableSize": 194810688,
-    "notes": "# VicPilem 1.4.11\n\n## Android, Android TV, dan Windows\n\n- Kualitas video kini dibatasi hingga **1080p (Full HD)** secara bawaan untuk menghemat kuota. Pilihan yang sudah Anda simpan tetap berlaku. Untuk mengubahnya, buka **Setelan → Kualitas video**.\n- Halaman detail memeriksa resolusi sumber utama sebelum Anda menekan **Putar**. Indikator **Siap · 1080p** berarti pilihan Full HD sudah ditemukan. Pemeriksaan ini juga berjalan saat Anda mengganti episode.\n- Pemutar memanfaatkan hasil pemeriksaan yang masih berlaku dan mengurangi permintaan ulang untuk edisi audio. Bahasa tambahan bisa dicari dari menu **Kualitas & audio**.\n- Saat koneksi terganggu, pemutar mencoba menyambung kembali dari posisi terakhir. Mode otomatis dapat menurunkan resolusi bila koneksi belum stabil.\n\n## Windows\n\n- Memperbaiki koneksi video yang bisa terputus saat menggunakan DNS pilihan. Buffer otomatis bertambah setelah gangguan.\n- Memperbaiki pemuatan kategori **18+** saat halaman pertama kosong, termasuk pencarian judul Filipina. Pengaturan konten dewasa dan PIN opsional tetap tersedia.\n- Menu **Kategori** menambahkan pilihan Netflix, Disney+ Hotstar, Prime Video, HBO, dan Apple TV. Tombol **Bagikan** dapat menyalin judul, tahun, dan nama platform jika tersedia. Daftar ini merupakan pilihan editorial. Ketersediaan resmi tiap wilayah dapat berbeda.\n\nUntuk memperbarui Android, pasang APK di atas versi sebelumnya tanpa mencopot aplikasi. Untuk Windows portabel, cadangkan dan pertahankan folder `Data`.\n",
-    "releaseUrl": "https://github.com/victaufik/VicPilem/releases/tag/v1.4.11",
-    "publishedAt": "2026-12-31T02:12:48Z"
+    "version": "1.4.12",
+    "url": "https://github.com/victaufik/VicPilem/releases/download/v1.4.12/VicPilem-Setup-1.4.12.exe",
+    "sha256": "36a922028a55d95108afec291bf6bfabf0f63a3b365280c787a07f491ec4f836",
+    "size": 194350646,
+    "portableUrl": "https://github.com/victaufik/VicPilem/releases/download/v1.4.12/VicPilem-1.4.12-portable.zip",
+    "portableSha256": "41cab624b6f1947515f07f3fdb8452125925e3a63ff1284fad01b03bcf7e07c5",
+    "portableSize": 194811222,
+    "notes": "# VicPilem 1.4.12 untuk Windows\n\n**[Unduh Setup Windows 64-bit (.exe)](https://github.com/victaufik/VicPilem/releases/download/v1.4.12/VicPilem-Setup-1.4.12.exe)**\n\nMulai versi 1.4.12, buka **Setelan → Cek versi & pembaruan → Unduh Setup (.exe)**. Setelah aplikasi memeriksa ukuran dan SHA-256, pilih **Pasang pembaruan**. VicPilem akan menutup aplikasi dan membuka Setup. Anda tidak perlu mengekstrak ZIP atau memindahkan berkas.\n\n## Cara beralih ke 1.4.12\n\n- **Windows terpasang:** gunakan pembaruan dari aplikasi atau jalankan Setup di atas instalasi lama. Riwayat dan setelan tetap tersimpan.\n- **Windows portabel 1.4.11 atau lebih lama:** tombol lama masih mengunduh ZIP. Untuk tetap memakai profil portabel, cadangkan `Data` lalu perbarui sekali dengan ZIP sambil mempertahankan folder tersebut. Pada pembaruan berikutnya, tombol **Pasang pembaruan** akan membuka Setup langsung di folder portabel yang sama. Jika Anda memilih instalasi biasa lewat tautan Setup di atas, Windows akan memakai profil terpisah.\n\nAndroid dan Android TV tetap menggunakan [VicPilem 1.4.11](https://github.com/victaufik/VicPilem/releases/tag/v1.4.11).\n",
+    "releaseUrl": "https://github.com/victaufik/VicPilem/releases/tag/v1.4.12",
+    "publishedAt": "2026-12-31T05:59:11Z"
 }
