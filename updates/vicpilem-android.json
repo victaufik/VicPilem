@@ -1,11 +1,11 @@
 {
-    "schemaVersion":  1,
-    "version":  "1.4.10",
-    "versionCode":  44,
-    "url":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.10/VicPilem-v1.4.10.apk",
-    "sha256":  "6f50af19e0d0f356e9c14e67ee28ca20b599dbf36efbda073f6181790b4dadd4",
-    "size":  15860369,
-    "notes":  "# VicPilem 1.4.10\n\n- **Android, Android TV, dan Windows:** menu **Kualitas \u0026 audio** menampilkan edisi audio yang ditemukan, termasuk suara asli, Indonesia, dan bahasa lain, tepat di bawah pilihan resolusi. Pilihan tambahan dapat muncul bertahap, tanpa mengganti audio yang sedang diputar.\n- **Android dan Android TV:** hasil pemilihan pemeran tampil sebagai kisi poster. Baris tombol di halaman detail dapat digulir dengan D-pad hingga tombol Trailer.\n- **Windows:** sinkronisasi subtitle mendukung langkah 0,1; 0,5; 1; dan 5 detik, masukan khusus, serta reset. Subtitle yang dikelola aplikasi tidak lagi bertumpuk dengan trek subtitle bawaan VLC.\n- **Android dan Windows:** SubDL menambah opsi pencarian subtitle. Subtitle bawaan sumber video tetap diutamakan.\n\nPasang Android di atas versi sebelumnya, tanpa mencopot aplikasi, untuk mempertahankan data. Untuk Windows portabel, pertahankan folder `Data` saat mengganti berkas aplikasi.\n",
-    "releaseUrl":  "https://github.com/victaufik/VicPilem/releases/tag/v1.4.10",
-    "publishedAt":  "2026-12-29T23:49:21Z"
+    "schemaVersion": 1,
+    "version": "1.4.11",
+    "versionCode": 45,
+    "url": "https://github.com/victaufik/VicPilem/releases/download/v1.4.11/VicPilem-v1.4.11.apk",
+    "sha256": "f42638bc6c11db0e3c70aa108f86e58a786478c23433f77c0c3a8ad2bd06ef14",
+    "size": 15864470,
+    "notes": "# VicPilem 1.4.11\n\n## Android, Android TV, dan Windows\n\n- Kualitas video kini dibatasi hingga **1080p (Full HD)** secara bawaan untuk menghemat kuota. Pilihan yang sudah Anda simpan tetap berlaku. Untuk mengubahnya, buka **Setelan → Kualitas video**.\n- Halaman detail memeriksa resolusi sumber utama sebelum Anda menekan **Putar**. Indikator **Siap · 1080p** berarti pilihan Full HD sudah ditemukan. Pemeriksaan ini juga berjalan saat Anda mengganti episode.\n- Pemutar memanfaatkan hasil pemeriksaan yang masih berlaku dan mengurangi permintaan ulang untuk edisi audio. Bahasa tambahan bisa dicari dari menu **Kualitas & audio**.\n- Saat koneksi terganggu, pemutar mencoba menyambung kembali dari posisi terakhir. Mode otomatis dapat menurunkan resolusi bila koneksi belum stabil.\n\n## Windows\n\n- Memperbaiki koneksi video yang bisa terputus saat menggunakan DNS pilihan. Buffer otomatis bertambah setelah gangguan.\n- Memperbaiki pemuatan kategori **18+** saat halaman pertama kosong, termasuk pencarian judul Filipina. Pengaturan konten dewasa dan PIN opsional tetap tersedia.\n- Menu **Kategori** menambahkan pilihan Netflix, Disney+ Hotstar, Prime Video, HBO, dan Apple TV. Tombol **Bagikan** dapat menyalin judul, tahun, dan nama platform jika tersedia. Daftar ini merupakan pilihan editorial. Ketersediaan resmi tiap wilayah dapat berbeda.\n\nUntuk memperbarui Android, pasang APK di atas versi sebelumnya tanpa mencopot aplikasi. Untuk Windows portabel, cadangkan dan pertahankan folder `Data`.\n",
+    "releaseUrl": "https://github.com/victaufik/VicPilem/releases/tag/v1.4.11",
+    "publishedAt": "2026-12-31T02:12:48Z"
 }

@@ -1,13 +1,13 @@
 {
-    "schemaVersion":  1,
-    "version":  "1.4.10",
-    "url":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.10/VicPilem-Setup-1.4.10.exe",
-    "sha256":  "8b5a065b9d857addd3d948a096fb4265b99e98561b1520b4419b2a1cd17b8ece",
-    "size":  194340082,
-    "portableUrl":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.10/VicPilem-1.4.10-portable.zip",
-    "portableSha256":  "4be40f0713bfe08b2b8c9c22f360b41e5bb04a4a39a2ce6a8d00145f5a7d7662",
-    "portableSize":  194801961,
-    "notes":  "# VicPilem 1.4.10\n\n- **Android, Android TV, dan Windows:** menu **Kualitas \u0026 audio** menampilkan edisi audio yang ditemukan, termasuk suara asli, Indonesia, dan bahasa lain, tepat di bawah pilihan resolusi. Pilihan tambahan dapat muncul bertahap, tanpa mengganti audio yang sedang diputar.\n- **Android dan Android TV:** hasil pemilihan pemeran tampil sebagai kisi poster. Baris tombol di halaman detail dapat digulir dengan D-pad hingga tombol Trailer.\n- **Windows:** sinkronisasi subtitle mendukung langkah 0,1; 0,5; 1; dan 5 detik, masukan khusus, serta reset. Subtitle yang dikelola aplikasi tidak lagi bertumpuk dengan trek subtitle bawaan VLC.\n- **Android dan Windows:** SubDL menambah opsi pencarian subtitle. Subtitle bawaan sumber video tetap diutamakan.\n\nPasang Android di atas versi sebelumnya, tanpa mencopot aplikasi, untuk mempertahankan data. Untuk Windows portabel, pertahankan folder `Data` saat mengganti berkas aplikasi.\n",
-    "releaseUrl":  "https://github.com/victaufik/VicPilem/releases/tag/v1.4.10",
-    "publishedAt":  "2026-12-29T23:49:21Z"
+    "schemaVersion": 1,
+    "version": "1.4.11",
+    "url": "https://github.com/victaufik/VicPilem/releases/download/v1.4.11/VicPilem-Setup-1.4.11.exe",
+    "sha256": "67232b1128fafaa941e26dbd1bce82d7d6d22117e0229cf491e0f516d59f15dd",
+    "size": 194349316,
+    "portableUrl": "https://github.com/victaufik/VicPilem/releases/download/v1.4.11/VicPilem-1.4.11-portable.zip",
+    "portableSha256": "fdb6f31b9d376fa0815c413822672de2de0056aecca7cbfdf28372c7c7671865",
+    "portableSize": 194810688,
+    "notes": "# VicPilem 1.4.11\n\n## Android, Android TV, dan Windows\n\n- Kualitas video kini dibatasi hingga **1080p (Full HD)** secara bawaan untuk menghemat kuota. Pilihan yang sudah Anda simpan tetap berlaku. Untuk mengubahnya, buka **Setelan → Kualitas video**.\n- Halaman detail memeriksa resolusi sumber utama sebelum Anda menekan **Putar**. Indikator **Siap · 1080p** berarti pilihan Full HD sudah ditemukan. Pemeriksaan ini juga berjalan saat Anda mengganti episode.\n- Pemutar memanfaatkan hasil pemeriksaan yang masih berlaku dan mengurangi permintaan ulang untuk edisi audio. Bahasa tambahan bisa dicari dari menu **Kualitas & audio**.\n- Saat koneksi terganggu, pemutar mencoba menyambung kembali dari posisi terakhir. Mode otomatis dapat menurunkan resolusi bila koneksi belum stabil.\n\n## Windows\n\n- Memperbaiki koneksi video yang bisa terputus saat menggunakan DNS pilihan. Buffer otomatis bertambah setelah gangguan.\n- Memperbaiki pemuatan kategori **18+** saat halaman pertama kosong, termasuk pencarian judul Filipina. Pengaturan konten dewasa dan PIN opsional tetap tersedia.\n- Menu **Kategori** menambahkan pilihan Netflix, Disney+ Hotstar, Prime Video, HBO, dan Apple TV. Tombol **Bagikan** dapat menyalin judul, tahun, dan nama platform jika tersedia. Daftar ini merupakan pilihan editorial. Ketersediaan resmi tiap wilayah dapat berbeda.\n\nUntuk memperbarui Android, pasang APK di atas versi sebelumnya tanpa mencopot aplikasi. Untuk Windows portabel, cadangkan dan pertahankan folder `Data`.\n",
+    "releaseUrl": "https://github.com/victaufik/VicPilem/releases/tag/v1.4.11",
+    "publishedAt": "2026-12-31T02:12:48Z"
 }

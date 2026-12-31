@@ -1,8 +1,13 @@
 # Catatan Perubahan VicPilem
 
-## 1.4.5 — Pembaruan online Android dan Windows
+## 1.4.11 — Pemutaran Full HD dan pemulihan koneksi
 
-**Status: sedang disiapkan; verifikasi akhir dan publikasi belum selesai.**
+- **Semua perangkat:** batas bawaan 1080p, pemeriksaan resolusi dari halaman detail, dan pemulihan saat aliran video terputus. Setelan kualitas yang sudah dipilih tetap berlaku.
+- **Windows:** perbaikan koneksi melalui DNS pilihan dan pemuatan kategori 18+, termasuk judul Filipina. Kategori pilihan platform dan tombol Bagikan juga tersedia.
+
+Lihat [catatan rilis 1.4.11](RELEASE-NOTES-1.4.11.md) untuk rincian dan petunjuk pembaruan.
+
+## 1.4.5 — Pembaruan online Android dan Windows
 
 ### Ditambahkan
 
