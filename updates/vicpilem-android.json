@@ -1,11 +1,11 @@
 {
-    "schemaVersion": 1,
-    "version": "1.4.12",
-    "versionCode": 46,
-    "url": "https://github.com/victaufik/VicPilem/releases/download/v1.4.12/VicPilem-v1.4.12.apk",
-    "sha256": "236e3e8c1f1a3a7751719ed98ccebe5e458a26a571f05ba45a711a7da3d8d88a",
-    "size": 15864465,
-    "notes": "# VicPilem 1.4.12\n\n## Android dan Android TV\n\n- Memperbaiki layar atau screensaver yang aktif saat video sedang diputar di Android TV.\n- Layar tetap menyala selama pemutaran dan buffering. Saat video dijeda, selesai, atau aplikasi ditinggalkan, layar kembali mengikuti pengaturan perangkat.\n- Pengaturan **Layar tetap menyala saat memutar** tetap dihormati.\n\n[Unduh APK Android dan Android TV](https://github.com/victaufik/VicPilem/releases/download/v1.4.12/VicPilem-v1.4.12.apk)\n\n## Windows\n\n**[Unduh Setup Windows 64-bit (.exe)](https://github.com/victaufik/VicPilem/releases/download/v1.4.12/VicPilem-Setup-1.4.12.exe)**\n\nMulai versi 1.4.12, buka **Setelan → Cek versi & pembaruan → Unduh Setup (.exe)**. Setelah aplikasi memeriksa ukuran dan SHA-256, pilih **Pasang pembaruan**. VicPilem akan menutup aplikasi dan membuka Setup. Anda tidak perlu mengekstrak ZIP atau memindahkan berkas.\n\n## Cara beralih ke 1.4.12\n\n- **Windows terpasang:** gunakan pembaruan dari aplikasi atau jalankan Setup di atas instalasi lama. Riwayat dan setelan tetap tersimpan.\n- **Windows portabel 1.4.11 atau lebih lama:** tombol lama masih mengunduh ZIP. Untuk tetap memakai profil portabel, cadangkan `Data` lalu perbarui sekali dengan ZIP sambil mempertahankan folder tersebut. Pada pembaruan berikutnya, tombol **Pasang pembaruan** akan membuka Setup langsung di folder portabel yang sama. Jika Anda memilih instalasi biasa lewat tautan Setup di atas, Windows akan memakai profil terpisah.\n\nPasang APK Android di atas versi sebelumnya tanpa mencopot aplikasi untuk mempertahankan data.\n\nGunakan `SHA256SUMS-1.4.12.txt` untuk memeriksa ketiga paket. Berkas `SHA256SUMS.txt` sebelumnya hanya mencakup dua paket Windows.\n",
-    "releaseUrl": "https://github.com/victaufik/VicPilem/releases/tag/v1.4.12",
-    "publishedAt": "2027-01-01T15:01:57Z"
+    "schemaVersion":  1,
+    "version":  "1.4.13",
+    "versionCode":  47,
+    "url":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.13/VicPilem-v1.4.13.apk",
+    "sha256":  "7cf24e6b1b5917b18be28d192a161f61b3380cbf7bd67ac1af6339f04afaa0a5",
+    "size":  15864472,
+    "notes":  "# VicPilem 1.4.13\n\nPembaruan perbaikan untuk Android, Android TV, dan Windows.\n\n## Yang diperbaiki\n\n- Riwayat, posisi tontonan, dan favorit untuk judul dengan beberapa pilihan suara.\n- Antrean unduhan, termasuk mempertahankan unduhan yang dijeda secara manual.\n- Filter keluarga dan perlindungan PIN pada daftar unduhan.\n- Kontrol, subtitle, dan posisi pemutaran video offline di Windows.\n- Pemuatan halaman katalog serta pemulihan saat koneksi terputus.\n- Penyimpanan indeks unduhan dan pengelolaan cache.\n\n## Memperbarui\n\n- **Android / Android TV:** pasang APK di atas versi sebelumnya tanpa mencopot aplikasi agar data tetap tersimpan.\n- **Windows terpasang:** gunakan pembaruan di aplikasi atau jalankan Setup setelah menutup VicPilem.\n- **Windows portabel 1.4.12:** pilih **Pasang pembaruan** di aplikasi. Cadangkan folder `Data` terlebih dahulu.\n- **Windows portabel 1.4.11 atau lebih lama:** perbarui sekali menggunakan ZIP sambil mempertahankan folder `Data`.\n\nUnduhan lama yang dijeda mungkin perlu dilanjutkan secara manual satu kali. Periksa integritas paket menggunakan `SHA256SUMS-1.4.13.txt`. Setup Windows belum ditandatangani Authenticode.\n",
+    "releaseUrl":  "https://github.com/victaufik/VicPilem/releases/tag/v1.4.13",
+    "publishedAt":  "2027-01-01T21:19:19Z"
 }

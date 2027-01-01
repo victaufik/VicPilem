@@ -1,5 +1,13 @@
 # Catatan Perubahan VicPilem
 
+## 1.4.13 — Perbaikan stabilitas dan data
+
+- Memperbaiki riwayat dan favorit lintas pilihan suara, serta antrean dan penyimpanan unduhan.
+- Memperbaiki filter keluarga, perlindungan PIN dan kontrol pemutar offline.
+- Meningkatkan pemulihan koneksi serta pemuatan katalog.
+
+Lihat [catatan rilis 1.4.13](RELEASE-NOTES-1.4.13.md) untuk petunjuk pembaruan.
+
 ## 1.4.12 — Layar Android TV dan pembaruan Windows
 
 - Mulai versi ini, tombol **Unduh Setup (.exe)** mengambil pemasang Windows untuk kedua edisi. Pilih **Pasang pembaruan** untuk menjalankannya setelah ukuran dan SHA-256 diverifikasi.

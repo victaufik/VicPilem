@@ -39,13 +39,13 @@ Pemeriksaan otomatis tidak memasang pembaruan tanpa persetujuan Anda. Jika konek
 ## Catatan perubahan dan verifikasi
 
 - [Catatan perubahan](CHANGELOG.md)
-- [Catatan rilis 1.4.12](RELEASE-NOTES-1.4.12.md)
-- Rilis 1.4.12 menyertakan `SHA256SUMS-1.4.12.txt` untuk ketiga paket. Rilis lain menyediakan daftar checksum pada halaman rilis masing-masing.
+- [Catatan rilis 1.4.13](RELEASE-NOTES-1.4.13.md)
+- Rilis 1.4.13 menyertakan `SHA256SUMS-1.4.13.txt` untuk ketiga paket. Rilis lain menyediakan daftar checksum pada halaman rilis masing-masing.
 
 Contoh pemeriksaan berkas di PowerShell:
 
 ```powershell
-Get-FileHash .\VicPilem-Setup-1.4.12.exe -Algorithm SHA256
+Get-FileHash .\VicPilem-Setup-1.4.13.exe -Algorithm SHA256
 ```
 
 Cocokkan hasilnya dengan berkas checksum pada rilis yang sama.
