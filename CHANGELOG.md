@@ -1,11 +1,12 @@
 # Catatan Perubahan VicPilem
 
-## 1.4.12 — Pembaruan Windows melalui Setup
+## 1.4.12 — Layar Android TV dan pembaruan Windows
 
 - Mulai versi ini, tombol **Unduh Setup (.exe)** mengambil pemasang Windows untuk kedua edisi. Pilih **Pasang pembaruan** untuk menjalankannya setelah ukuran dan SHA-256 diverifikasi.
 - Saat dibuka melalui tombol tersebut, Setup memperbarui edisi portabel di folder yang sama dan mempertahankan `Data`.
+- **Android dan Android TV:** layar tetap menyala saat video diputar atau buffering, sehingga screensaver tidak mengganggu tontonan. Pengaturan layar tetap menyala tetap dihormati.
 
-Lihat [catatan rilis 1.4.12](RELEASE-NOTES-1.4.12.md) untuk petunjuk bagi pengguna versi lama. Android dan Android TV tetap di 1.4.11.
+Lihat [catatan rilis 1.4.12](RELEASE-NOTES-1.4.12.md) untuk petunjuk bagi pengguna versi lama.
 
 ## 1.4.11 — Pemutaran Full HD dan pemulihan koneksi
 
