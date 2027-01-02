@@ -1,5 +1,13 @@
 # Catatan Perubahan VicPilem
 
+## 1.4.14 — Android dan Android TV
+
+- Pemutar mencoba kembali episode yang sama jika koneksi gagal saat mencari sumber video.
+- Permintaan yang dibatalkan melepas koneksi. Pencarian DNS untuk alamat yang sama bisa dipakai bersama.
+- Uji DNS berjalan terpisah dari pemuatan katalog.
+
+[Petunjuk pembaruan Android 1.4.14](RELEASE-NOTES-1.4.14.md). Windows tetap di 1.4.13.
+
 ## 1.4.13 — Perbaikan stabilitas dan data
 
 - Memperbaiki riwayat dan favorit lintas pilihan suara, serta antrean dan penyimpanan unduhan.
