@@ -1,5 +1,12 @@
 # Catatan Perubahan VicPilem
 
+## 1.4.15 — Setelan dan kontrol pemutar
+
+- Android dan Android TV: Setelan dibagi menjadi enam kelompok, dengan Tampilan dan Tema warna di bagian pertama.
+- Ponsel: tombol kembali di kiri atas, pilihan episode di kanan bawah, serta putar/jeda dan lompat 10 detik di tengah video.
+
+[Catatan rilis Android 1.4.15](RELEASE-NOTES-1.4.15.md). Windows tetap di 1.4.13.
+
 ## 1.4.14 — Android dan Android TV
 
 - Pemutar mencoba kembali episode yang sama jika koneksi gagal saat mencari sumber video.

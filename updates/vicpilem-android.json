@@ -1,11 +1,11 @@
 {
     "schemaVersion":  1,
-    "version":  "1.4.14",
-    "versionCode":  48,
-    "url":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.14/VicPilem-v1.4.14.apk",
-    "sha256":  "84c13878196ac08eb4cf2bec7dc59f7e7f5389203c74972ac84ac0e82b1e27f3",
-    "size":  15868567,
-    "notes":  "# VicPilem 1.4.14 — Android dan Android TV\n\nPembaruan ini mengurangi waktu tunggu saat berpindah episode atau sering berganti judul.\n\n- Jika koneksi terputus saat mencari sumber video, pemutar mencoba kembali episode dan pilihan suara yang sama satu kali.\n- Permintaan yang sudah dibatalkan melepas koneksi agar judul berikutnya bisa dimuat lebih cepat.\n- Pencarian DNS bersamaan untuk alamat yang sama digabungkan. Pada Android 7 atau lebih baru, aplikasi juga memperbarui cache DNS dan koneksi yang tidak digunakan saat jaringan berganti.\n- **Uji DNS aktif** kini berjalan terpisah dari pemuatan katalog.\n\n## Cara memperbarui\n\nBuka **Setelan → Cek versi \u0026 pembaruan** atau [unduh APK Android dan Android TV](https://github.com/victaufik/VicPilem/releases/download/v1.4.14/VicPilem-v1.4.14.apk). Pasang langsung di atas versi lama agar riwayat, unduhan, dan setelan tetap tersimpan.\n\nJika koneksi masih tersendat, buka **Setelan → DNS aplikasi** dan pilih ulang penyedia DNS yang sedang digunakan untuk menyegarkan koneksi.\n\n**Windows** tetap di [versi 1.4.13](https://github.com/victaufik/VicPilem/releases/tag/v1.4.13): [Setup 64-bit](https://github.com/victaufik/VicPilem/releases/download/v1.4.13/VicPilem-Setup-1.4.13.exe) · [ZIP portabel](https://github.com/victaufik/VicPilem/releases/download/v1.4.13/VicPilem-1.4.13-portable.zip).\n",
-    "releaseUrl":  "https://github.com/victaufik/VicPilem/releases/tag/v1.4.14",
-    "publishedAt":  "2027-01-02T00.01.30Z"
+    "version":  "1.4.15",
+    "versionCode":  49,
+    "url":  "https://github.com/victaufik/VicPilem/releases/download/v1.4.15/VicPilem-v1.4.15.apk",
+    "sha256":  "7c37a1157cf90ae994605dd34a76423399f66eeaec3c459211b788ebc1849630",
+    "size":  15868638,
+    "notes":  "# VicPilem 1.4.15 — Android dan Android TV\n\n## Setelan\n\n- Setelan kini dibagi menjadi enam kelompok. **Tampilan** dan **Tema warna** berada di bagian pertama.\n- Di ponsel, pilihan aktif tampil di bawah nama setelan. Di TV, pilihan aktif tampil di sebelah kanan dan tombol arah remote berpindah langsung antaropsi.\n\n## Pemutar ponsel\n\n- Tombol **Kembali** ada di kiri atas. Tombol **Episode** untuk serial ada di kanan bawah.\n- Tombol **Mundur 10 detik**, **Putar/Jeda**, dan **Maju 10 detik** berada di tengah video.\n- Daftar episode terbuka tanpa menggeser garis waktu. Posisi subtitle menyesuaikan saat kontrol muncul.\n\n## Cara memperbarui\n\nBuka **Setelan → Aplikasi → Cek versi \u0026 pembaruan** atau [unduh APK Android dan Android TV](https://github.com/victaufik/VicPilem/releases/download/v1.4.15/VicPilem-v1.4.15.apk). Pasang langsung di atas versi sebelumnya agar data tetap tersimpan.\n\n**Windows** tetap di [versi 1.4.13](https://github.com/victaufik/VicPilem/releases/tag/v1.4.13): [Setup 64-bit](https://github.com/victaufik/VicPilem/releases/download/v1.4.13/VicPilem-Setup-1.4.13.exe) · [ZIP portabel](https://github.com/victaufik/VicPilem/releases/download/v1.4.13/VicPilem-1.4.13-portable.zip).\n",
+    "releaseUrl":  "https://github.com/victaufik/VicPilem/releases/tag/v1.4.15",
+    "publishedAt":  "2027-01-02T06.13.17Z"
 }

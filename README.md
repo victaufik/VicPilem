@@ -6,7 +6,7 @@ Aplikasi untuk Android, Android TV, dan Windows 64-bit.
 
 ## Unduh aplikasi
 
-Pilih rilis sesuai perangkat: **[Android dan Android TV 1.4.14](https://github.com/victaufik/VicPilem/releases/tag/v1.4.14)** atau **[Windows 1.4.13](https://github.com/victaufik/VicPilem/releases/tag/v1.4.13)**.
+Pilih rilis sesuai perangkat: **[Android dan Android TV 1.4.15](https://github.com/victaufik/VicPilem/releases/tag/v1.4.15)** atau **[Windows 1.4.13](https://github.com/victaufik/VicPilem/releases/tag/v1.4.13)**.
 
 | Perangkat | Paket | Cara memakai |
 | --- | --- | --- |
@@ -39,7 +39,7 @@ Pemeriksaan otomatis tidak memasang pembaruan tanpa persetujuan Anda. Jika konek
 ## Catatan perubahan dan verifikasi
 
 - [Catatan perubahan](CHANGELOG.md)
-- [Android dan Android TV 1.4.14](RELEASE-NOTES-1.4.14.md) · `SHA256SUMS-1.4.14.txt`
+- [Android dan Android TV 1.4.15](RELEASE-NOTES-1.4.15.md) · `SHA256SUMS-1.4.15.txt`
 - [Windows 1.4.13](RELEASE-NOTES-1.4.13.md) · `SHA256SUMS-1.4.13.txt`
 
 Contoh pemeriksaan berkas di PowerShell:
